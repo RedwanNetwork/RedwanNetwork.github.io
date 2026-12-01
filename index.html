@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Redwanul Islam (Redwan) | Network Engineer · DTN &amp; UAV Networks Research</title>
+<meta name="description" content="Md Redwanul Islam (Redwan): network support engineer at Agni Systems PLC, Dhaka, and co-author of ProFocus (IEEE OMLET 2026), a routing protocol for Delay Tolerant Networks. Interested in signal processing and machine learning for delay-tolerant and UAV networks. Applying for an MSc in Communications and Networking.">
+<meta name="author" content="Md Redwanul Islam">
+<meta name="keywords" content="Md Redwanul Islam, Redwan, Delay Tolerant Networks, DTN routing, ProFocus, IEEE OMLET 2026, UAV networks, machine learning for networks, network engineer, AIUB, MSc Communications and Networking, Bangladesh">
+
+<link rel="canonical" href="https://redwannetwork.github.io/">
+
+<!-- Link previews (LinkedIn, email, chat apps) -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Md Redwanul Islam (Redwan) | Network Engineer &amp; Researcher">
+<meta property="og:description" content="Network engineer at an ISP in Dhaka. DTN routing research (IEEE OMLET 2026). Applying for an MSc in Communications and Networking.">
+<meta property="og:url" content="https://redwannetwork.github.io/">
+<meta property="og:image" content="https://redwannetwork.github.io/og-image.jpg">
+
+<!-- Helps Google understand who this page is about -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Md Redwanul Islam",
+  "alternateName": "Redwan",
+  "jobTitle": "Network Support Engineer",
+  "worksFor": { "@type": "Organization", "name": "Agni Systems PLC" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "American International University-Bangladesh" },
+  "knowsAbout": ["Delay Tolerant Networks", "Routing protocols", "UAV networks", "Machine learning", "Signal processing", "Computer networking", "Cisco IOS", "MikroTik RouterOS", "Azure networking"],
+  "email": "mailto:redwanuleislam@gmail.com",
+  "url": "https://redwannetwork.github.io/",
+  "sameAs": ["https://www.linkedin.com/in/redwanulslam", "https://github.com/RedwanNetwork"]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --surface: #ffffff;
+    --text: #1d232a;
+    --muted: #5b6672;
+    --line: #e3e6e8;
+    --accent: #0b6e70;
+    --accent-soft: #e4f2f1;
+    --radius: 10px;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161a; --surface: #192026; --text: #e6e9ec; --muted: #9aa5b0;
+      --line: #2a333b; --accent: #5cc6c2; --accent-soft: #1d3434;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .inner { max-width: 880px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  nav .brand { font-family: var(--serif); font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+  nav a.link { color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a.link:hover { color: var(--accent); }
+
+  main { max-width: 880px; margin: 0 auto; padding: 0 24px 64px; }
+
+  header.hero { display: grid; grid-template-columns: 1fr 176px; gap: 40px; align-items: start; padding: 60px 0 40px; }
+  .hero h1 { font-family: var(--serif); font-size: 42px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .hero .role { color: var(--muted); font-size: 18px; margin: 0 0 18px; }
+  .hero p { margin: 0 0 14px; }
+  .hero img { width: 176px; height: 176px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); background: var(--accent-soft); margin-top: 8px; }
+  .seeking { display: inline-block; background: var(--accent-soft); color: var(--accent); font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; margin-bottom: 18px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn { display: inline-block; padding: 8px 16px; border-radius: 8px; font-size: 15px; font-weight: 500; text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--surface); }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { opacity: .9; color: #fff; }
+  @media (prefers-color-scheme: dark) { .btn.primary, .btn.primary:hover { color: #0c1a1a; } }
+
+  section { padding: 36px 0 8px; border-top: 1px solid var(--line); }
+  section h2 { font-family: var(--serif); font-size: 26px; margin: 0 0 20px; letter-spacing: -0.005em; }
+  h3 { font-size: 18px; margin: 0 0 4px; }
+
+  .interests { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .interest { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .interest strong { display: block; margin-bottom: 4px; }
+  .interest span { color: var(--muted); font-size: 15px; }
+  .lead { margin: 0 0 18px; }
+
+  ul.news { list-style: none; padding: 0; margin: 0; }
+  ul.news li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 5px 0; }
+  ul.news time { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin-bottom: 16px; }
+  .card.pub { border-left: 3px solid var(--accent); }
+  .card ul { margin: 10px 0 0; padding-left: 20px; }
+  .card li { margin-bottom: 5px; }
+  .authors { font-size: 15.5px; margin-top: 4px; }
+  .venue { color: var(--muted); font-style: italic; font-size: 15.5px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; }
+  .tag.plain { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+  .stat { font-weight: 600; color: var(--accent); }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+  .project { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .project p { margin: 6px 0 10px; color: var(--muted); font-size: 15.5px; }
+  .status { color: var(--muted); font-size: 14px; }
+  .status::before { content: "●"; margin-right: 6px; font-size: 10px; vertical-align: 2px; color: #d49a18; }
+
+  .item { margin-bottom: 24px; }
+  .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  .when { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+  .sub { color: var(--muted); }
+  .item ul { margin: 8px 0 0; padding-left: 20px; }
+  .item li { margin-bottom: 4px; }
+  .roles { list-style: none; padding: 0 !important; margin: 6px 0 8px !important; font-size: 15.5px; }
+  .roles li { margin: 0 !important; }
+
+  table.courses { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 12px; }
+  table.courses th { text-align: left; font-weight: 600; padding: 8px 12px 8px 0; vertical-align: top; width: 170px; white-space: nowrap; }
+  table.courses td { padding: 8px 0; color: var(--muted); }
+  table.courses tr + tr { border-top: 1px solid var(--line); }
+
+  ul.plain { margin: 0; padding-left: 20px; }
+  ul.plain li { margin-bottom: 8px; }
+
+  .skills { display: grid; gap: 12px; }
+  .skills div { display: grid; grid-template-columns: 200px 1fr; gap: 12px; }
+  .skills strong { font-weight: 600; }
+  .skills span { color: var(--muted); }
+
+  footer { max-width: 880px; margin: 0 auto; padding: 24px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+  @media (max-width: 680px) {
+    body { font-size: 16px; }
+    header.hero { grid-template-columns: 1fr; padding-top: 36px; gap: 20px; }
+    header.hero img { order: -1; width: 120px; height: 120px; margin: 0; }
+    .hero h1 { font-size: 32px; }
+    .projects { grid-template-columns: 1fr; }
+    ul.news li, .skills div { grid-template-columns: 1fr; gap: 0; }
+    table.courses th { display: block; padding-bottom: 0; }
+    table.courses td { display: block; padding-top: 2px; }
+    nav .inner { gap: 14px; }
+    nav a.link { font-size: 14px; }
+  }
+  @media print { nav, .buttons { display: none; } section { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a class="brand" href="#top">Redwan</a>
+    <a class="link" href="#research">Research</a>
+    <a class="link" href="#publications">Publications</a>
+    <a class="link" href="#experience">Experience</a>
+    <a class="link" href="#education">Education</a>
+    <a class="link" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <header class="hero">
+    <div>
+      <h1>Md Redwanul Islam</h1>
+      <p class="role">Network Support Engineer, Agni Systems PLC · Dhaka, Bangladesh</p>
+      <span class="seeking">Seeking an MSc in Communications &amp; Networking</span>
+      <p>
+        I studied Electrical and Electronic Engineering at AIUB and have worked in network support at an ISP
+        in Dhaka since 2023, keeping Cisco and MikroTik networks running for embassy and multinational office
+        clients. On the research side, I ran the simulations for a delay-tolerant network routing paper accepted
+        at IEEE OMLET 2026, and my capstone drone detected fire and smoke in live video.
+      </p>
+      <p>
+        Most of my day is spent reacting to network problems. What I want now is to move from operating networks
+        to designing them, using data to see failures coming. For that I need the theory, mainly statistical
+        signal processing and machine learning, and that is what I want from a master's degree.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="cv.pdf" download="Md_Redwanul_Islam_CV.pdf">Download CV (PDF)</a>
+        <a class="btn" href="mailto:redwanuleislam@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/redwanulslam">LinkedIn</a>
+        <a class="btn" href="https://github.com/RedwanNetwork">GitHub</a>
+      </div>
+    </div>
+    <img src="photo.jpg" alt="Photo of Md Redwanul Islam" width="176" height="176">
+  </header>
+
+  <section id="research">
+    <h2>Research interests</h2>
+    <p class="lead">Signal processing and machine learning for delay-tolerant and UAV networks.</p>
+    <div class="interests">
+      <div class="interest">
+        <strong>Routing in delay-tolerant networks</strong>
+        <span>Probabilistic and opportunistic forwarding when no end-to-end path exists.</span>
+      </div>
+      <div class="interest">
+        <strong>UAV networks and sensing</strong>
+        <span>Drones as mobile nodes and sensors, building on my wildfire-detection capstone.</span>
+      </div>
+      <div class="interest">
+        <strong>Data-driven network operations</strong>
+        <span>Using traffic data and ML to detect anomalies and predict faults before users notice them.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>Highlights</h2>
+    <ul class="news">
+      <li><time>Nov 2026</time><span>Promoted to Senior Executive (Network Support Engineer) at Agni Systems PLC.</span></li>
+      <li><time>Oct 2026</time><span>Earned Microsoft Certified: Azure Network Engineer Associate (AZ-700).</span></li>
+      <li><time>Sep 2026</time><span>Earned Cisco Certified Specialist, Enterprise Core (CCNP ENCOR).</span></li>
+      <li><time>2026</time><span>Paper <em>ProFocus</em> accepted at IEEE OMLET 2026, Nairobi, Kenya.</span></li>
+      <li><time>2026</time><span>Selected for APNIC Foundation BCAP 2026: one of 130 participants from 1,544 applicants.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <article class="card pub">
+      <div><span class="tag">Conference</span><span class="tag plain">Accepted</span></div>
+      <h3 style="margin-top:10px">ProFocus: A Hybrid Probabilistic Routing Protocol for Delay Tolerant Networks</h3>
+      <div class="authors">S. Siddika, M. S. Z. Abid, S. D. Suvo, <strong>M. R. Islam</strong>, et al.</div>
+      <div class="venue">2026 IEEE International Conference on Optics, Machine Learning and Emerging Technology (OMLET), Nairobi, Kenya. Scopus indexed.</div>
+      <div class="sub" style="font-size:14.5px;margin-top:4px">Camera-ready version submitted for IEEE Xplore.<!-- Replace with: <a href="DOI-LINK">IEEE Xplore</a> --></div>
+      <p style="margin:12px 0 0">ProFocus is a PRoPHET-assisted version of Spray-and-Focus. It picks relays by delivery predictability and splits message copies by binary spraying. <strong>My role: simulation and performance evaluation.</strong></p>
+      <ul>
+        <li>Ran the simulations in ONE Simulator on the Helsinki city map (15 to 60 nodes, 12 to 96 h runs), varying node count, simulation time, transmit range and message TTL.</li>
+        <li>Benchmarked ProFocus against PRoPHET and Spray-and-Focus.</li>
+        <li>Measured about <span class="stat">99% message delivery</span> at 60 nodes, with lower latency and overhead than both baselines.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Research projects</h2>
+    <article class="card">
+      <div class="row"><h3>Solar-Powered Autonomous Drone for Wildfire Detection</h3><span class="when">2021</span></div>
+      <div class="sub" style="font-size:15.5px">BSc capstone, AIUB · Grade A+ · Supervised by Dr. Nazmul Arefin · Paper in preparation</div>
+      <p style="margin:10px 0 0">Built during the COVID restrictions. I led a team of four and worked on both the software and the hardware.</p>
+      <ul>
+        <li>Wrote the fire and smoke detection in Python with OpenCV and tested it on video we filmed outdoors.</li>
+        <li>Built an augmented 3-class dataset from animal photos we took ourselves, then fine-tuned MobileNetV2 on it (transfer learning) to <span class="stat">99.3% accuracy</span>, so the drone could spot animals in danger near a fire.</li>
+        <li>Built the 700 mm solar-charged hexacopter (APM 2.8, M8N GPS) and flew Mission Planner waypoint missions to log GPS and battery data.</li>
+        <li>Modelled the cascaded PID altitude and attitude control in MATLAB/Simulink.</li>
+        <li>Configured live IP-camera streaming from the drone to the control station.</li>
+      </ul>
+    </article>
+
+    <h3 style="margin:28px 0 12px">Current side projects</h3>
+    <div class="projects">
+      <article class="project">
+        <h3>MikroTik health monitor</h3>
+        <p>A web tool that runs routine checks on MikroTik routers (link status, packet loss, traffic thresholds). The next phase adds anomaly detection (Isolation Forest) to flag traffic spikes that look like DDoS. Built around problems I see at work. Python, RouterOS API, Flask, scikit-learn.</p>
+        <span class="status">In progress</span>
+      </article>
+      <article class="project">
+        <h3>Network labs</h3>
+        <p>EVE-NG labs from my CCNP ENCOR and AZ-700 preparation: routing, switching, MikroTik and cloud networking. Nothing comes from production; everything is rebuilt in the lab with made-up addressing.</p>
+        <span class="status">Ongoing</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="row"><h3>Agni Systems PLC</h3><span class="when">Apr 2023 – present</span></div>
+      <div class="sub">Internet service provider · Dhaka, Bangladesh</div>
+      <ul class="roles">
+        <li><strong>Senior Executive</strong> (Network Support Engineer) · Nov 2026 – present</li>
+        <li><strong>Executive</strong> (Network Support Engineer) · Aug 2023 – Oct 2026</li>
+        <li><strong>Junior Executive</strong> (Junior Network Support Engineer) · Apr 2023 – Jul 2023</li>
+      </ul>
+      <ul>
+        <li>Configure and troubleshoot static routing and BGP on Cisco IOS and MikroTik RouterOS for multi-site clients, together with firewall rules, NAT, QoS and bandwidth management.</li>
+        <li>Monitor uptime and traffic for about 2,000 client links, up from about 400 when I started, using Wireshark and internal tools.</li>
+        <li>Resolved 450 network faults, on site and remotely.</li>
+        <li>Visited 500+ client sites, including embassies and multinational offices, for installation and maintenance.</li>
+        <li>As a junior executive, helped set up LAN, VLAN and Wi-Fi networks at client premises and troubleshot DNS, DHCP and cabling faults.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Electrical Trainee</h3><span class="when">Sep 2021 – Nov 2021</span></div>
+      <div class="sub">Dhaka Electric Supply Company Ltd. (DESCO) · Dhaka, Bangladesh</div>
+      <ul>
+        <li>Took part in substation inspections and transformer fault diagnosis, and kept the test and maintenance logs.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><h3>BSc in Electrical and Electronic Engineering</h3><span class="when">2018 – 2021 · awarded Mar 2023</span></div>
+      <div class="sub">American International University-Bangladesh (AIUB), Dhaka</div>
+      <ul>
+        <li>Top 5% of the class in Telecommunications Engineering (90) and Principles of Communications (88).</li>
+        <li>A+ in Microprocessor and Embedded Systems, VLSI Circuit Design, and the capstone thesis.</li>
+      </ul>
+      <table class="courses">
+        <tr><th>Higher mathematics</th><td>Differential Calculus and Analytic Geometry; Integral Calculus and Differential Equations; Complex Variable, Laplace and Z-Transforms; Matrices, Vector and Fourier Analysis; Numerical Methods; Computational Statistics and Probability</td></tr>
+        <tr><th>Signals and systems</th><td>Signal and Linear System; Digital Signal Processing; Modern Control Systems with lab</td></tr>
+        <tr><th>Field theory</th><td>Electromagnetic Fields and Waves</td></tr>
+        <tr><th>Communications</th><td>Principles of Communications; Telecommunications Engineering</td></tr>
+      </table>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Higher Secondary Certificate (HSC), Science</h3><span class="when">2014 – 2016</span></div>
+      <div class="sub">Giasuddin Islamic Model College, Narayanganj · GPA 5.00/5.00</div>
+    </div>
+    <p class="sub" style="margin:0">English: IELTS Academic, overall band 6.5 (2026).</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications &amp; awards</h2>
+    <ul class="plain">
+      <li><strong>APNIC Foundation BCAP 2026</strong> (Building Capabilities in the Asia Pacific): selected as one of 130 participants from 1,544 applicants. The programme sponsored the two exams below.</li>
+      <li>Microsoft Certified: Azure Network Engineer Associate (AZ-700), Oct 2026</li>
+      <li>Cisco Certified Specialist, Enterprise Core (CCNP ENCOR), Sep 2026</li>
+      <li>Training: How to Write a Successful Research Paper (2 h) and Mastering Linux: The Comprehensive Guide (71.5 h), Udemy via APNIC Foundation, 2026</li>
+      <li>IEEE Student Branch, AIUB, and Engineering Students' Association of Bangladesh member (2021). Youth club volunteer leading 5+ digital-literacy programmes (2022).</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><strong>Signal processing &amp; modelling</strong><span>MATLAB/Simulink, Python (OpenCV, Keras), ONE Simulator</span></div>
+      <div><strong>Networking</strong><span>Cisco IOS, MikroTik RouterOS v6/v7, static routing, BGP, VLAN, NAT, QoS, VPN, firewalls, bandwidth management, DNS/DHCP</span></div>
+      <div><strong>Wireless &amp; voice</strong><span>Ubiquiti UniFi and Grandstream access points, Wi-Fi, IP telephony</span></div>
+      <div><strong>Labs &amp; analysis</strong><span>Wireshark, EVE-NG, Cisco Packet Tracer</span></div>
+      <div><strong>Systems &amp; cloud</strong><span>Linux (Ubuntu), Windows Server, Microsoft Azure networking, Microsoft 365</span></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="margin-top:0">
+      I'm applying for MSc programmes in Communications and Networking. I'd be glad to hear from faculty
+      working on delay-tolerant or UAV networks, or on machine learning for network data.
+    </p>
+    <p>
+      Email: <a href="mailto:redwanuleislam@gmail.com">redwanuleislam@gmail.com</a><br>
+      LinkedIn: <a href="https://www.linkedin.com/in/redwanulslam">linkedin.com/in/redwanulslam</a><br>
+      GitHub: <a href="https://github.com/RedwanNetwork">github.com/RedwanNetwork</a><br>
+      CV: <a href="cv.pdf" download="Md_Redwanul_Islam_CV.pdf">Download PDF</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>© 2026 Md Redwanul Islam · Last updated December 2026</footer>
+
+</body>
+</html>
